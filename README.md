@@ -25,6 +25,5 @@ The multi-stage Dockerfile builds for AMD64 and ARM64 and runs as a non-root use
 
 The GitHub Actions workflow validates source changes on pull requests and publishes a commit-SHA tagged multi-architecture image on pushes to `main`, then updates the separate GitOps repository. See the DevOps repository's README for the required repository variables and secrets.
 
-![Website](static/images/golang-website.png)
 
 
