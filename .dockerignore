@@ -1,0 +1,8 @@
+.git
+.github
+.vscode
+*.exe
+*.test
+coverage.out
+Dockerfile*
+README*
